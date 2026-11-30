@@ -60,6 +60,7 @@
             <property name="addEveryOneGroup" value="true"/>
             <property name="usernameHeader" value="sec-username"/>
             <property name="groupsHeader" value="sec-roles"/>
+            <property name="roleHeader" value="sec-mapstore-role"/>
             <property name="listDelimiter" value=";"/>
             <property name="authoritiesMapper" ref="rolesMapper"/>
             <property name="groupMapper">
