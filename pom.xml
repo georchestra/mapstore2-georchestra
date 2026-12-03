@@ -16,7 +16,7 @@
         <tomcat.port>8080</tomcat.port>
         <tomcat.version>11.0.27</tomcat.version>
         <jackson.version>2.22.4</jackson.version>
-        <guava.version>32.0.0-jre</guava.version>
+        <guava.version>33.7.2-jre</guava.version>
         <jsr305.version>3.0.2</jsr305.version>
         <log4j.version>2.26.1</log4j.version>
         <georchestra.datadir>/etc/georchestra</georchestra.datadir>
@@ -33,9 +33,9 @@
         <mockito-core.version>4.0.0</mockito-core.version>
         <cargo.version>1.10.27</cargo.version>
         <!-- MapStore‑specific -->
-        <mapstore-services.version>1.13.0</mapstore-services.version>
-        <geostore-webapp.version>2.7.0</geostore-webapp.version>
-        <http_proxy.version>1.7.0</http_proxy.version>
+        <mapstore-services.version>1.13.01</mapstore-services.version>
+        <geostore-webapp.version>2.7.1</geostore-webapp.version>
+        <http_proxy.version>1.7.1</http_proxy.version>
         <print-lib.version>2.5.3</print-lib.version>
     </properties>
     <dependencyManagement>
